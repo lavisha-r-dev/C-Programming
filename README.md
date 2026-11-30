@@ -1,5 +1,6 @@
 Basics of C Programming :-
 This folder contains basic programming concepts, arithmetic calculations and operators.
+
 Concepts Covered :
 - Basic input and output
 - Variables and data types
