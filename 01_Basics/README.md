@@ -1,6 +1,6 @@
 Basics of C Programming :-
 
-This folder contains beginner-level C programs covering basic programming concepts, arithmetic calculations and operators.
+This folder contains basic programming concepts, arithmetic calculations and operators.
 
 Concepts Covered :
 
