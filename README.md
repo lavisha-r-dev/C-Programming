@@ -7,5 +7,5 @@ Concepts Covered :
 - Relational operators
 - Mathematical calculations
 - Formula-based programs
-Language
-C Programming
+ Language
+ C Programming
