@@ -10,5 +10,5 @@ Concepts Covered :
 - Switch-case statement
 - Multiple and combined conditions
 
-Language
+Language :
 C Programming
